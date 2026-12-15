@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Phani Rithvij's GitHub Stats, Rank: A+</title>
-        <desc id="descId">Total Stars Earned: 165, Total Commits  (last year) : 2095, Total PRs: 917, Total Issues: 983, Contributed to (last year): 109</desc>
+        <desc id="descId">Total Stars Earned: 165, Total Commits  (last year) : 2101, Total PRs: 917, Total Issues: 983, Contributed to (last year): 109</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 20.85533355739701;
+        stroke-dashoffset: 20.853259185614025;
       }
     }
   
